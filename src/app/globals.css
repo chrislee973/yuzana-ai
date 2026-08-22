@@ -1055,24 +1055,25 @@ nav.scrolled {
 
 /* ── Contact form ───────────────────────────────────────── */
 
+/* Bare on the page, like the reference — no card border/background. */
 .contact-form {
-  border: 1px solid var(--rule);
-  background: var(--warm-white);
-  padding: 2rem;
+  border: 0;
+  background: transparent;
+  padding: 0;
 }
 
 .form-group {
-  margin-bottom: 1.4rem;
+  margin-bottom: 1.1rem;
 }
 
 .form-group label {
   display: block;
-  margin-bottom: 0.45rem;
-  font-size: 0.76rem;
-  font-weight: 500;
+  margin-bottom: 0.4rem;
+  font-size: 10px;
+  font-weight: 400;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #625e58;
+  color: var(--text-muted);
 }
 
 .form-group label .required-mark {
@@ -1103,12 +1104,13 @@ nav.scrolled {
 .form-group input,
 .form-group textarea {
   width: 100%;
-  border: 1px solid #c9c2b8;
+  border: 1px solid var(--light-gray);
   border-radius: 1px;
-  background: #fff;
+  background: var(--warm-white);
   color: var(--ink);
-  padding: 0.95rem 1rem;
-  font-size: 1rem;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 300;
   line-height: 1.7;
   transition:
     border-color 0.2s ease,
@@ -1127,13 +1129,10 @@ nav.scrolled {
   box-shadow: 0 0 0 3px rgba(184, 151, 106, 0.12);
 }
 
-.form-group textarea {
-  min-height: 220px;
-  resize: vertical;
-}
-
+.form-group textarea,
 .form-group .textarea-large {
-  min-height: 200px;
+  min-height: 100px;
+  resize: vertical;
 }
 
 .btn-submit {
@@ -1227,9 +1226,7 @@ textarea.error:focus {
 }
 
 .site-footer-copy {
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 11px;
   color: var(--text-muted);
 }
 
