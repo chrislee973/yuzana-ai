@@ -98,6 +98,8 @@ div[id] {
   scroll-margin-top: calc(var(--nav-height) + 0.5rem);
 }
 
+/* Tracking is normal, matching the reference. Set explicitly rather than
+   omitted so headings never inherit tracking from a letter-spaced parent. */
 h1,
 h2,
 h3,
@@ -106,7 +108,7 @@ h4 {
   font-family: var(--font-cormorant), Georgia, serif;
   font-weight: 600;
   line-height: 1.08;
-  letter-spacing: -0.02em;
+  letter-spacing: normal;
   color: var(--ink);
 }
 
