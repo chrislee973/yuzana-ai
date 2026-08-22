@@ -267,6 +267,7 @@ nav.scrolled {
   gap: 2rem;
 }
 
+/* Text wordmark, matching the reference: Cormorant Garamond 600 / 22px / 0.04em */
 .logo {
   display: inline-flex;
   align-items: center;
@@ -275,11 +276,12 @@ nav.scrolled {
   background: transparent;
   padding: 0;
   cursor: pointer;
-}
-
-.nav-logo-image {
-  height: 42px;
-  width: auto;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--ink);
 }
 
 .nav-links {
@@ -374,16 +376,20 @@ nav.scrolled {
 }
 
 .hero-copy .subhead {
-  margin-bottom: 1.75rem;
+  margin-bottom: 2rem;
+  max-width: 31rem;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.85;
 }
 
 .hero-audience {
-  max-width: 34rem;
+  max-width: 29rem;
   margin: 0 0 2.25rem;
-  padding: 0.4rem 0 0.4rem 1rem;
+  padding: 0.35rem 0 0.35rem 0.9rem;
   border-left: 2px solid var(--accent);
-  font-size: 0.86rem;
-  line-height: 1.72;
+  font-size: 12px;
+  line-height: 1.65;
   color: var(--ink);
 }
 
@@ -391,38 +397,39 @@ nav.scrolled {
   padding-top: 0.4rem;
 }
 
+/* Aside type follows the reference exactly — the previous larger quote and
+   credential sizes pushed the direct-contact block below the fold. */
 .hero-quote-block {
   border-left: 2px solid var(--accent);
-  padding: 1rem 0 1rem 1.2rem;
-  margin-bottom: 2rem;
+  padding: 0.85rem 0 0.85rem 1.25rem;
+  margin-bottom: 1.75rem;
 }
 
 .hero-quote {
   margin-bottom: 0.75rem;
   font-family: var(--font-cormorant), Georgia, serif;
-  font-size: 1.65rem;
+  font-size: 17px;
   font-style: italic;
   font-weight: 400;
-  line-height: 1.55;
-  color: #66615a;
+  line-height: 1.65;
+  color: var(--text-secondary);
 }
 
 .hero-quote-attr {
   margin: 0;
-  font-size: 0.78rem;
+  font-size: 11px;
   line-height: 1.7;
-  letter-spacing: 0.04em;
-  color: #746f68;
+  color: var(--text-muted);
 }
 
 .aside-label,
 .hero-aside-label {
   margin: 0 0 0.75rem;
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #746f68;
+  color: var(--text-muted);
 }
 
 .aside-label-spaced {
@@ -437,10 +444,10 @@ nav.scrolled {
 
 .credential-list li {
   position: relative;
-  margin-bottom: 0.95rem;
+  margin-bottom: 0.7rem;
   padding-left: 1rem;
-  font-size: 0.86rem;
-  line-height: 1.55;
+  font-size: 12px;
+  line-height: 1.5;
   color: var(--text-secondary);
 }
 
@@ -448,7 +455,7 @@ nav.scrolled {
   content: "";
   position: absolute;
   left: 0;
-  top: 0.62rem;
+  top: 0.5rem;
   width: 4px;
   height: 4px;
   border-radius: 999px;
@@ -456,8 +463,8 @@ nav.scrolled {
 }
 
 .direct-contact {
-  margin-top: 1.9rem;
-  padding-top: 1.3rem;
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
   border-top: 1px solid var(--rule);
 }
 
@@ -469,8 +476,8 @@ nav.scrolled {
 
 .direct-contact p {
   margin: 0;
-  font-size: 0.82rem;
-  line-height: 1.95;
+  font-size: 12px;
+  line-height: 1.9;
   color: var(--text-secondary);
 }
 
@@ -760,11 +767,9 @@ nav.scrolled {
   color: var(--text-muted);
 }
 
+/* Normal flow, not flex — the badge sits inline after the sector text so it
+   blockifies nothing and keeps the reference's vertical-align. */
 .rec-sector {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem;
   margin-bottom: 0.55rem;
   font-size: 0.68rem;
   letter-spacing: 0.14em;
@@ -791,34 +796,16 @@ nav.scrolled {
 }
 
 .active-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
+  display: inline-block;
   background: var(--off-white);
   color: var(--accent-dark);
   border: 1px solid var(--accent);
   border-radius: 2px;
   padding: 2px 8px;
-  font-size: 0.6rem;
+  font-size: 9px;
   letter-spacing: 0.1em;
-}
-
-.active-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 999px;
-  background: var(--accent-dark);
-  animation: active-pulse 2.4s ease-in-out infinite;
-}
-
-@keyframes active-pulse {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.35;
-  }
+  margin-left: 8px;
+  vertical-align: middle;
 }
 
 .tag-row {
@@ -1378,10 +1365,6 @@ textarea.error:focus {
     --section-space: 3.25rem;
   }
 
-  .nav-logo-image {
-    height: 38px;
-  }
-
   .hero-split,
   section {
     padding-top: 3.25rem;
@@ -1483,22 +1466,6 @@ textarea.error:focus {
     padding: 0.25rem 0 0.25rem 1rem;
   }
 
-  .hero-quote {
-    font-size: 1.38rem;
-    line-height: 1.45;
-  }
-
-  .hero-quote-attr {
-    font-size: 0.72rem;
-    line-height: 1.6;
-  }
-
-  .credential-list li {
-    margin-bottom: 0.7rem;
-    font-size: 0.82rem;
-    line-height: 1.5;
-  }
-
   .btn {
     padding: 0.88rem 1.2rem;
     font-size: 0.66rem;
@@ -1539,10 +1506,6 @@ textarea.error:focus {
     --section-space: 2.8rem;
   }
 
-  .nav-logo-image {
-    height: 34px;
-  }
-
   .menu-toggle {
     width: 38px;
     height: 38px;
@@ -1551,10 +1514,6 @@ textarea.error:focus {
   .hero-copy h1 {
     font-size: clamp(2.35rem, 10.5vw, 3.4rem);
     max-width: none;
-  }
-
-  .hero-quote {
-    font-size: 1.28rem;
   }
 
   .headshot-frame {

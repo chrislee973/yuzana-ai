@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { SECTIONS } from "@/lib/sections";
 
@@ -115,14 +114,7 @@ export default function Navigation() {
           onClick={scrollToTop}
           aria-label="YUZANA — back to top"
         >
-          <Image
-            src="/yuzanalogo(blacktext).svg"
-            alt="YUZANA"
-            width={200}
-            height={86}
-            priority
-            className="nav-logo-image"
-          />
+          YUZANA
         </button>
         <button
           className="menu-toggle"

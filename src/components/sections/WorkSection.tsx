@@ -105,10 +105,7 @@ export default function WorkSection() {
             <div>
               <div className="rec-sector">
                 Law Enforcement · Major Municipal Agency
-                <span className="active-badge">
-                  <span className="active-dot" aria-hidden="true" />
-                  Active
-                </span>
+                <span className="active-badge">Active</span>
               </div>
               <h3 className="rec-title">
                 Executive cybersecurity advisory for a major municipal law
