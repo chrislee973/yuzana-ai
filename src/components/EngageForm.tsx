@@ -63,7 +63,7 @@ export default function EngageForm() {
 
       if (daysSinceSubmission < 7) {
         setNotice(
-          "You recently submitted a request. We typically respond within 48 hours."
+          "You recently submitted a request. Timothy typically replies within two business days."
         );
       }
     } catch (error) {
@@ -412,7 +412,7 @@ export default function EngageForm() {
           Thank you for reaching out.
         </h3>
         <p style={{ color: "#FAF9F6", margin: 0 }}>
-          We&apos;ll review your message and respond within 48 hours.
+          Timothy reads every submission personally and replies within two business days.
         </p>
       </div>
     </>
