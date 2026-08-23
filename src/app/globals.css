@@ -25,7 +25,6 @@
   --text-muted: #9a9690;
   --accent: #b8976a;
   --accent-dark: #8c6e49;
-  --deep-brown: #3a2d1f;
   --dark-rule: #2e2c29;
   --container: 1080px;
   --container-wide: 1180px;
@@ -1171,8 +1170,9 @@ textarea.error:focus {
 
 /* ── CTA band ───────────────────────────────────────────── */
 
+/* Reference colours (ink ground, muted body copy); our own type scale. */
 .cta-band {
-  background-color: var(--deep-brown);
+  background-color: var(--ink);
   padding: clamp(4rem, 7vw, 5.5rem) var(--page-gutter);
   text-align: center;
 }
@@ -1192,7 +1192,7 @@ textarea.error:focus {
 
 .cta-band p {
   margin-bottom: 2rem;
-  color: rgba(250, 249, 246, 0.74);
+  color: var(--text-muted);
 }
 
 /* ── Footer ─────────────────────────────────────────────── */
