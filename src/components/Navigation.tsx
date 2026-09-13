@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { SECTIONS } from "@/lib/sections";
+import YuzanaMark from "@/components/YuzanaMark";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -114,7 +115,8 @@ export default function Navigation() {
           onClick={scrollToTop}
           aria-label="YUZANA — back to top"
         >
-          YUZANA
+          <YuzanaMark className="logo-mark" />
+          <span>YUZANA</span>
         </button>
         <button
           className="menu-toggle"

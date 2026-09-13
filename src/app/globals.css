@@ -268,21 +268,38 @@ nav.scrolled {
   gap: 2rem;
 }
 
-/* Text wordmark, matching the reference: Cormorant Garamond 600 / 22px / 0.04em */
+/* Brand lockup, reproducing yuzana-lockup.svg from the handoff: IBM Plex Sans
+   SemiBold at 0.08em beside the mark, in the brand's graphite rather than the
+   site's --ink.
+
+   Every proportion is derived from --mark-h using the ratios measured off that
+   file (mark ink height 48u, font-size 34u, gap 24.5u, mark centre sitting
+   1.85u below the wordmark's optical centre), so resizing the lockup anywhere
+   keeps the artwork's own spacing. */
 .logo {
+  --mark-h: 27px;
   display: inline-flex;
   align-items: center;
+  gap: calc(var(--mark-h) * 0.5104);
   flex-shrink: 0;
   border: 0;
   background: transparent;
   padding: 0;
   cursor: pointer;
-  font-family: var(--font-cormorant), Georgia, serif;
-  font-size: 22px;
+  font-family: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+  font-size: calc(var(--mark-h) * 0.7083);
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
   line-height: 1;
-  color: var(--ink);
+  color: #12161c;
+}
+
+/* Cropped to its ink bounds, so height here is the mark's true visual height. */
+.logo-mark {
+  height: var(--mark-h);
+  width: auto;
+  flex-shrink: 0;
+  transform: translateY(calc(var(--mark-h) * 0.0385));
 }
 
 .nav-links {
